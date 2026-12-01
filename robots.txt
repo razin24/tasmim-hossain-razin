@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://razin24.github.io/tasmim-hossain-razin/sitemap.xml
